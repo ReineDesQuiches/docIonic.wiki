@@ -1,4 +1,4 @@
-Ceci est un edocumentation sur le Framework IONIC, rassemblant l'utilisation de divers plugins
+Ceci est une documentation sur le Framework IONIC, rassemblant l'utilisation de divers plugins
 
 Pour créer un projet IONIC
 `ionic start nomProjet` ou `ionic start blank nomProjet` pour un projet sans thème
